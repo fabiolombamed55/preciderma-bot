@@ -1,17 +1,41 @@
-node_modules/
-dist/
+# dependencies
+node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+# NÃO ignorar dist - queremos enviar para o Render!
+# /dist
+
+# misc
+.DS_Store
 .env
 .env.local
-.env.*.local
-*.log
+.env.development.local
+.env.test.local
+.env.production.local
+
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-.DS_Store
-.idea/
-.vscode/
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Lerna leaves behind .tarball.tgz files when publishing from a mono repo root
+.tarball.tgz
+
+# System files
+.AppleDouble
+.LSOverride
 *.swp
 *.swo
 *~
-.cache/
-coverage/
+
+# IDE
+.vscode
+.idea
+*.sublime-project
+*.sublime-workspace
